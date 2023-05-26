@@ -1,5 +1,7 @@
 Tools to implement a new "Similar Courses" format across all the course pages.
 
+All scripts give an estimated time, and also use multithreading to ZOOM
+
 ***
 
 # similarCourseFinder
