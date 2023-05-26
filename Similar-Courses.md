@@ -7,13 +7,13 @@ All scripts give an estimated time, and also use multithreading to ZOOM
 # similarCourseFinder
 
 Scrapes a given list of URLs, outputs a spreadsheet containing:
-    * Page Title
-    * URL
-    * Faculty
-    * School
-    * Number of Similar Courses
-    * Similar Courses by course name
-    * Notes (Usually errors)
+* Page Title
+* URL
+* Faculty
+* School
+* Number of Similar Courses
+* Similar Courses by course name
+* Notes (Usually errors)
 ## Requirements:
 * BeautifulSoup
 
