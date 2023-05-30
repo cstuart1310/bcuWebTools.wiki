@@ -33,3 +33,8 @@ Uses data from a course page (Yes it re-scrapes and that's efficient but I didn'
 Checks if a header image from a similar course can be used in the similar tile thingy by checking its' size.
 
 Needs a big file containing media ID's to work
+
+***
+
+# Code Spreadsheet
+CTRL + A then CTRL + C the content of htmlGenerator's output, then CTRL + A CTRL + V it into the code tab, then (hopefully) the formulas will mean you can just select and copy everything you need for one similarCourse block
