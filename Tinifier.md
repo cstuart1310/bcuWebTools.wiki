@@ -10,7 +10,7 @@ Auto crops, resizes, and drops the quality of an image to be good for the websit
 * In the folder containing tinifier.py, make sure there's two empty folders:
     * Raw
     * Organized
-* Make sure there's API keys in the tinyKeys array, you can make multiple accounts and put multiple keys in if you start hitting the limit of tinify free
+* Make sure there's API keys in the tinyKeys.txt file (Create this in the same folder as tinify.py if it doesn't exist), you can make multiple accounts and put multiple keys in if you start hitting the limit of tinify free
 
 # To Use:
 * Run script in terminal
