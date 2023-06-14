@@ -23,10 +23,9 @@ to whatever you're looking for
 
 ## Requirements
 * BeautifulSoup - pip install beautifulsoup4
-* PILLOW - pip install Pillow
 
 ## To Set Up
-Enter a list of URLs into links.txt (Put links.txt in the same folder as massResolutionChecker.py)
+Enter a list of URLs into links.txt (Put links.txt in the same folder as redirectChecker.py)
 One URL per-line, with https:// included
 
 ## To Run
