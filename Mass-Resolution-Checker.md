@@ -20,10 +20,11 @@ to whatever you're looking for
 
 
 ## To Set Up
-Enter a list of URLs into massURLs.txt
-One URL per-line, with https:// included
+Enter a list of URLs into links.txt (Put links.txt in the same folder as massResolutionChecker.py) One URL per-line, with https:// included
 
 ## To Run
-* Open your default browser and have a single tab open (Just so URLs don't get skipped while waiting for the browser to open)
+
+* Make sure output.csv is not currently open (The file can exist but doesnt need to exist as it'll be overwritten)
 * Press Run
-* Each page will be opened as a new tab in the browser window
+* Enter Y and press enter
+* Results will be outputted to output.csv
