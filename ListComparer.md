@@ -7,9 +7,6 @@ Anything to ignore can be added to the ignoreList array
 
 
 
-## Requirements
-* BeautifulSoup - pip install beautifulsoup4
-
 ## To Set Up
 Enter items into ListA/ListB.txt, one item per line
 
