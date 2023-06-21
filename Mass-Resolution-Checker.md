@@ -1,4 +1,4 @@
-
+# Course-Scanning Version
 Goes through a list of courses and gets the resolution of either the hero image, or gallery images depending on which type of header it detects.
 
 * If the image is the correct res for the type (Hero/Gallery), it'll mark in the spreadsheet as "Ideal".
@@ -15,6 +15,9 @@ and
 * `galleryImageSection=site.split("swiper swiperCourseGallery")[1]#after this bit`
 * `galleryImageSection=galleryImageSection.split("swiper-button-prev")[0]#before this bit`
 to whatever you're looking for
+
+# Non-Course Scanning version
+Works almost the same as the above version, but instead checks a URL which directly links to an image instead of linking to a course page
 
 ***
 
